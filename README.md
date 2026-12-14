@@ -12,6 +12,7 @@ This portfolio project draws on Matthew Rojas's experience in recruiting leaders
 
 | Resource | HR need | Output |
 |---|---|---|
+| [AI Headcount Movement Reconciliation](workforce-planning/headcount-movement-reconciliation.md) | Opening and closing headcount need reconciliation across reporting periods | Movement register, variance calculation, and reporting-owner review |
 | [AI Performance Cycle Instructions Checker](manager-enablement/performance-cycle-instructions-checker.md) | Review cycle instructions can disagree across documents and system settings | Source-linked discrepancy register, process-owner questions, and launch verification checklist |
 | [AI People Metrics Reconciliation Kit](people-analytics/people-metrics-reconciliation-kit.md) | Two HR reports give different figures for the same metric | Definition comparison, documented adjustments, and a reporting-owner review |
 | [AI HR Service Routing Test Kit](hr-service-delivery/hr-service-routing-test-kit.md) | HR teams need to test where requests go before changing intake rules | Synthetic test cases, routing gaps, and a retest log |
